@@ -21,14 +21,14 @@
     "test:e2e:roles": "E2E_FLUJO=1 playwright test e2e/roles.e2e.ts"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.4",
+    "@astrojs/sitemap": "^3.7.7",
     "@astrojs/vercel": "^11.0.11",
-    "@sentry/astro": "^11.14.0",
+    "@sentry/astro": "^11.23.0",
     "@supabase/ssr": "^0.12.7",
-    "@supabase/supabase-js": "^2.117.0",
+    "@supabase/supabase-js": "^2.120.0",
     "@vercel/analytics": "^2.0.1",
-    "astro": "^7.4.2",
-    "sharp": "^0.35.4",
+    "astro": "^7.4.14",
+    "sharp": "^0.35.6",
     "zod": "^4.6.7"
   },
   "overrides": {
@@ -40,12 +40,12 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@axe-core/playwright": "^4.14.0",
-    "@playwright/test": "^1.64.0",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
     "@tailwindcss/vite": "^4.3.3",
-    "@vitest/coverage-v8": "^5.1.0",
-    "eslint": "^10.12.0",
-    "prettier": "^3.9.8",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.2",
     "supabase": "^2.122.0",
     "tailwindcss": "^4.3.3",
     "typescript": "^6.0.3",
